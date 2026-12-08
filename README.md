@@ -1,4 +1,4 @@
-\# Insurance Registry
+# Insurance Registry
 
 
 
@@ -6,7 +6,7 @@ A command-line application for managing records of insured people. I built it as
 
 
 
-\## How to run
+## How to run
 
 
 
@@ -22,17 +22,17 @@ python main.py
 
 
 
-\## Menu, translated:
+## Menu, translated:
 
 
 
-1\. \*\*Přidat pojištěného\*\* — Add a record
+1. **Přidat pojištěného** — Add a record
 
-2\. \*\*Vypsat všechny\*\* — List all records
+2. **Vypsat všechny** — List all records
 
-3\. \*\*Vyhledat\*\* — Search by first and last name
+3. **Vyhledat** — Search by first and last name
 
-4\. \*\*Konec\*\* — Exit
+4. **Konec** — Exit
 
 
 
@@ -40,19 +40,20 @@ Records are stored in memory and cleared when the application exits.
 
 
 
-\## Project files
+## Project files
 
 
 
-\- `main.py` — Starts the application.
+- `main.py` — Starts the application.
 
-\- `app.py` — Handles the console menu and user interaction.
+- `app.py` — Handles the console menu and user interaction.
 
-\- `validace.py` — Validates user input.
+- `validace.py` — Validates user input.
 
-\- `tridy\_pro\_pojisteni.py` — Defines the registry, record, and form classes.
+- `tridy_pro_pojisteni.py` — Defines the registry, record, and form classes.
 
 
 
-\*\*Author:\*\* Marija Cjurupa
+
+**Author:** Marija Cjurupa
 
